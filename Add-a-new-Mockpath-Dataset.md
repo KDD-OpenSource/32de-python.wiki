@@ -27,7 +27,7 @@ You can execute it (best in a screen session) with
 `cat query.cypher | /usr/bin/cypher-shell —format plain > output.csv`
 
 Once the query executed, put the output-file in the python framework to make it accessible in
-`32de-python\tests\data`
+`32de-python/tests/data`
 
 You still need to tell Python how to find it, so in `util/meta_path_loader_dispatcher.py` add your dataset in the class `MetaPathLoaderDispatcher` to the variables `available_datasets` (name and description) and `dataset_to_loader` (relative path to output file you just created)
 
