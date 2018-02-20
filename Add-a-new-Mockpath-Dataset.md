@@ -12,7 +12,7 @@ They can be easily obtained by querying manually (example for programming lanuag
 
 Once these ids are collected, replace those ids in the lists in a cypher query like the following and replace
 `/computer/programming_language/`
-with your domain.
+with your domain. Note that the `3` here corresponds to the longest allowed meta path, you might want to change this.
 ```
 MATCH p = (a)-[*1..3]-(b)
 WHERE 
