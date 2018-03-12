@@ -24,7 +24,8 @@ RETURN a.name as a_set, b.name as b_set, extract(n IN nodes(p)| labels(n)) AS no
 ```
 save this file on watson on `/home/bp/dataset-extraction` to your own folder as `query.cypher`
 You can execute it (best in a screen session) with
-`cat query.cypher | /usr/bin/cypher-shell —format plain > output.csv`
+`cat query.cypher | /usr/bin/cypher-shell -u neo4j -a bolt://localhost:PORT_NUMBER --format plain > output.csv`
+change PORT_NUMBER to the bolt port-number of your database.
 
 Once the query executed, put the output-file in the python framework to make it accessible in
 `32de-python/tests/data`
